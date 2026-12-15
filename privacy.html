@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
-  <meta name="description" content="Quiet Pace privacy policy — your data stays on your devices, in Apple Health, and optionally in your private iCloud. We never see it.">
+  <meta name="description" content="Quiet Pace privacy policy — your workouts stay on your devices and in Apple Health. Optional private iCloud sync covers route plans. We never see it.">
   <title>Quiet Pace — Privacy Policy</title>
   <style>
     :root {
@@ -72,30 +72,22 @@
     <div class="wrap">
       <span class="eyebrow">Private by design</span>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 29 September 2026</p>
+      <p class="updated">Last updated: 15 December 2026</p>
 
       <div class="callout">
-        <p><b>The short version:</b> Quiet Pace has no servers of its own, and no account is required. Your
-        runs and health insights stay on your iPhone, in Apple Health, and &mdash; if you turn sync on &mdash;
-        in <b>your</b> private iCloud. Optional coach sharing is opt-in. We &mdash; the developer &mdash; never
-        receive your data, and there are no ads, analytics, trackers, or Quiet Pace accounts.</p>
+        <p>Quiet Pace has no servers of its own and requires no app account. Your runs and health insights are processed on your devices and in Apple Health when connected. Only plans you build with Apple Maps are eligible for optional route sync. We have no ads or trackers.</p>
       </div>
 
       <h2>Who this applies to</h2>
-      <p>This policy covers the Quiet Pace app for iPhone and Apple Watch (&ldquo;Quiet Pace&rdquo;,
+      <p>This policy covers the Quiet Pace app for iPhone, iPad and Apple Watch (&ldquo;Quiet Pace&rdquo;,
       &ldquo;the app&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). By using Quiet Pace you agree to this policy.</p>
 
       <h2>What Quiet Pace accesses on your device</h2>
-      <p>Quiet Pace asks permission for a few things, and uses each only to make the app work.
-      Processing uses your device and the Apple services described below;
-      none of this data is transmitted to the developer.</p>
+      <p>Quiet Pace asks for permissions when a feature needs them. The app does not send this information to the developer.</p>
       <ul>
-        <li><b>Location.</b> Used to record your route, distance, and pace while a run is active,
-          and to find nearby routes when you open the route finder. Route discovery and directions
-          send search areas and route endpoints to Apple Maps for processing. Recorded routes are
-          stored on your device. Optional private iCloud sync and sharing are controlled by you;
-          runs saved to Apple Health follow your Health settings.
-          Location and route data are never sent to us.</li>
+        <li><b>Location.</b> Quiet Pace uses location to measure route, distance and pace while recording. Nearby searches and directions use Apple Maps. Apple may receive the search area and requested points to return paths and map results.</li>
+        <li><b>Microphone and speech.</b> With your permission, note dictation uses the microphone and on-device speech recognition. Quiet Pace does not send your audio to us.</li>
+        <li><b>Bluetooth.</b> You can connect a Bluetooth heart rate sensor during a run.</li>
         <li><b>Apple Health (HealthKit).</b> With your permission, Quiet Pace reads workout,
           heart-rate, heart-rate-variability, resting-heart-rate, sleep, and running-form data to
           build your insights, and writes your recorded runs back to Apple Health. This read and
@@ -104,43 +96,32 @@
       </ul>
 
       <h2>What we collect</h2>
-      <p><b>Nothing on our servers.</b> Quiet Pace has no backend of its own and does not send your
-      personal data to the developer. The developer has no ability to see your runs, health data, location,
-      or how you use the app. You don&rsquo;t need an account to use Quiet Pace.</p>
+      <p>We do not operate servers for Quiet Pace. The app does not send your runs, health data or location to the developer. If you choose to send us a file or a support message, we can see what you include.</p>
 
-      <h2>iCloud sync (opt-in)</h2>
-      <p>Quiet Pace can mirror your runs, saved routes, and training notes across your devices using
-      Apple&rsquo;s CloudKit in <b>your private iCloud database</b>. Sync is
-      off by default for a new installation; you can turn it on in Settings. An
-      existing sync preference is preserved when you update the app. You can turn
-      sync off anytime in Settings. A new or changed iCloud account requires your
-      explicit approval before local history can be uploaded. Data in private iCloud is under your Apple
-      Account &mdash; we cannot read it. Turning sync off stops new uploads; existing copies in iCloud remain
-      until you delete them via Apple&rsquo;s iCloud settings or by deleting the app&rsquo;s iCloud data.</p>
+      <h2>Optional iCloud sync for route plans</h2>
+      <p>In build 22, route plan sync is off by default. To use it, enable it in Settings and approve the current Apple Account. A change of account pauses transfers until you approve the new account. Approving it can upload eligible plans already on this device, including plans synced from a previous account. Your private iCloud database can then store route names, paths, start points, distances, identifiers and save dates for routes you build and verify with Apple Maps. Route names and paths may reveal personal information, including places you visit.</p>
+      <p>Quiet Pace does not sync recorded workouts, health readings, routes from runs, imported files, notes or estimates learned from your training. Turning sync off stops transfers and leaves existing copies in iCloud. If you still use TestFlight build 21, sync was on by default and could include recorded runs, routes and notes. Turn it off on those devices before switching Apple Accounts. Build 22 does not read or remove those earlier synced records. Manage or delete those copies in Apple&#x27;s iCloud settings.</p>
 
-      <h2>Sharing with a coach (optional)</h2>
-      <p>If you choose to share a program review with a coach, Quiet Pace uses CloudKit sharing
-      (<code>CKShare</code>) to invite another person via a link they accept in their own iCloud.
-      Sharing is never automatic. Only what you explicitly share is visible to the invitee; you can stop
-      sharing from the app. We do not operate a coach network or intermediary server.</p>
+      <h2>Sharing with a coach</h2>
+      <p>You can export a program review as a PDF and choose a destination yourself. A review can contain training history and performance estimates. Check what you send. A recipient can keep a copy. Earlier beta invitations use Apple CloudKit. You can inspect an existing invitation or stop sharing it. The app no longer uploads new reviews or feedback to CloudKit.</p>
+
+      <h2>Data exports and diagnostics</h2>
+      <p>In Settings, Export all my data creates a ZIP file with your runs in GPX format, saved routes and notes. These files may include places you visit. Check the contents before you choose where to save or send them.</p>
+      <p>Quiet Pace keeps up to 25 recent crash, hang and performance reports on your device. It does not send them automatically. When reports are available, use App health in Settings to share them with a recipient you choose or to clear them.</p>
 
       <h2>How your data is used</h2>
-      <p>Your data is used on your device (and, when sync is on, kept in your private iCloud) to compute
-      your training intelligence &mdash; readiness, training load, records, aerobic durability, and the rest.
-      The calculations run on your iPhone. Nothing is sent to the developer.</p>
+      <p>Quiet Pace calculates readiness, training load, records and other insights on your device. The developer receives none of these calculations.</p>
 
       <h2>Third parties</h2>
       <p>Quiet Pace does not include any third-party analytics or advertising SDKs, and does not embed
       third-party trackers. It relies only on Apple&rsquo;s own frameworks:</p>
       <ul>
         <li><b>Apple HealthKit</b> &mdash; your health data remains in Apple Health, under your control.</li>
-        <li><b>Apple CloudKit / iCloud</b> &mdash; optional sync and optional coach shares, in your Apple Account.</li>
+        <li><b>Apple CloudKit / iCloud</b> &mdash; Optional route plan sync and management of earlier coach invitations.</li>
         <li><b>Apple StoreKit</b> &mdash; processes membership purchases. Apple handles payment; we
           receive no payment or personal information from it.</li>
         <li><b>Apple Music / MusicKit</b> &mdash; with your permission, authorizes and plays music
           through your Apple Music account. We do not receive your library or listening history.</li>
-        <li><b>Apple Maps / MapKit</b> &mdash; processes map searches and directions for route
-          discovery and planning. We do not receive those requests.</li>
       </ul>
       <p>Apple&rsquo;s handling of any information is governed by
       <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s Privacy Policy</a>.</p>
@@ -151,14 +132,11 @@
       device&rsquo;s Settings under your Apple Account.</p>
 
       <h2>Keeping and deleting your data</h2>
-      <p>You control data on your device and in Apple Health. Delete an individual run inside the app, or
-      delete the app, and that data is removed from Quiet Pace on the device. Health data is managed in the
-      Apple Health app. If you used iCloud sync or coach share, manage or delete those copies through
-      Apple&rsquo;s iCloud settings. There is nothing on our servers to request, because we never held it.</p>
+      <p>You can change app permissions in your device settings and manage Health access in Apple Health. Removing access stops future reads. Copies already imported into Quiet Pace remain on the device until deleted.</p>
+      <p>You can delete a run in Quiet Pace or delete the app to remove its local data. Manage Health data in Apple Health and iCloud copies in your iCloud settings. Device backups are separate from route sync. Deleting the app does not remove exported files or copies you sent to someone else.</p>
 
       <h2>Children</h2>
-      <p>Quiet Pace is not directed to children under 13, and &mdash; as above &mdash; collects no
-      personal information from anyone.</p>
+      <p>Quiet Pace is not intended for children under 13.</p>
 
       <h2>Changes to this policy</h2>
       <p>If this policy changes, we&rsquo;ll update this page and the &ldquo;last updated&rdquo; date above.
