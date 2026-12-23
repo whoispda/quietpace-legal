@@ -13,14 +13,14 @@
       --surface:  #12161F;
       --text:     #ECEEF1;
       --muted:    #949CAA;
-      --faint:    #6B7280;
+      --faint:    #949CAA;
       --mint:     #5AE0AE;
-      --twilight: #8E82FF;
       --line:     rgba(255,255,255,.09);
       --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
       --sans:  -apple-system, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
     }
     * { box-sizing: border-box; }
+    a { overflow-wrap: anywhere; }
     body {
       margin: 0; background: var(--ink); color: var(--text);
       font-family: var(--sans); line-height: 1.65; -webkit-font-smoothing: antialiased;
@@ -31,7 +31,7 @@
     .wrap { width: min(720px, 100% - 44px); margin-inline: auto; }
     header.top { border-bottom: 1px solid var(--line); }
     .top-in { display: flex; align-items: center; gap: 10px; height: 60px; }
-    .mark { width: 24px; height: 24px; }
+    .mark { flex-shrink: 0; }
     .brand { font-weight: 600; letter-spacing: -.01em; }
     .brand span { color: var(--muted); font-weight: 400; }
     main { padding: clamp(40px, 7vw, 72px) 0 80px; }
@@ -59,10 +59,11 @@
 <body>
   <header class="top">
     <div class="wrap top-in">
-      <svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <circle cx="16" cy="16" r="14" stroke="var(--mint)" stroke-width="2" opacity=".4"/>
-        <path d="M16 4a12 12 0 0 1 0 24" stroke="var(--mint)" stroke-width="2.4" stroke-linecap="round"/>
-        <circle cx="16" cy="16" r="3.4" fill="var(--twilight)"/>
+      <svg xmlns="http://www.w3.org/2000/svg" class="mark" width="30" height="21" aria-hidden="true" viewBox="0 0 800 560">
+      <g transform="translate(0 0) scale(1)">
+      <path fill="#63d8b4" d="M40 223C216 222 322 -1 572 18Q535 65 536 119C338 121 233 352 41 309C-11 297 -15 223 40 223Z M120 346C272 342 371 169 546 156Q568 218 629 243C444 231 309 463 118 436C61 428 61 349 120 346Z M223 465C340 445 399 330 535 293C582 278 608 345 570 371C480 432 420 558 236 555C179 554 169 475 223 465Z"/>
+      <circle cx="683" cy="103" r="103" fill="#ffffff"/>
+      </g>
       </svg>
       <span class="brand">Quiet Pace <span>&middot; Privacy</span></span>
     </div>
@@ -72,7 +73,7 @@
     <div class="wrap">
       <span class="eyebrow">Private by design</span>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 15 December 2026</p>
+      <p class="updated">Last updated: 23 December 2026</p>
 
       <div class="callout">
         <p>Quiet Pace has no servers of its own and requires no app account. Your runs and health insights are processed on your devices and in Apple Health when connected. Only plans you build with Apple Maps are eligible for optional route sync. We have no ads or trackers.</p>
@@ -85,32 +86,54 @@
       <h2>What Quiet Pace accesses on your device</h2>
       <p>Quiet Pace asks for permissions when a feature needs them. The app does not send this information to the developer.</p>
       <ul>
-        <li><b>Location.</b> Quiet Pace uses location to measure route, distance and pace while recording. Nearby searches and directions use Apple Maps. Apple may receive the search area and requested points to return paths and map results.</li>
+        <li><b>Location.</b> Quiet Pace uses location to measure your route, distance and pace on a run. Find routes can suggest past runs without requesting your current location. Members can also use their location to find nearby routes. Apple Maps may receive a search area and requested points to return paths and directions.</li>
         <li><b>Microphone and speech.</b> With your permission, note dictation uses the microphone and on-device speech recognition. Quiet Pace does not send your audio to us.</li>
         <li><b>Bluetooth.</b> You can connect a Bluetooth heart rate sensor during a run.</li>
-        <li><b>Apple Health (HealthKit).</b> With your permission, Quiet Pace reads workout,
-          heart-rate, heart-rate-variability, resting-heart-rate, sleep, and running-form data to
-          build your insights, and writes your recorded runs back to Apple Health. This read and
-          write happens on your device; your Health data stays under your control in the Health app.</li>
+        <li><b>Apple Health (HealthKit).</b> With your permission, Quiet Pace reads workouts, routes, distance, active energy, heart rate, heart rate variability, resting heart rate, sleep and running form to show your history and insights. It can save recorded runs to Apple Health. An iPhone run with measured distance needs permission to save both the workout and the distance. You choose separately whether to save its route.</li>
+        <li><b>Weight and energy on phone runs.</b> For a measured phone run, Quiet Pace uses your latest available weight from Apple Health, distance and time to estimate active energy. Quiet Pace stores the estimate with your run. New phone runs show a dash without a weight reading. Older estimates may remain visible in the app. Estimates without a known weight source are excluded from new exports to Health. Saving the run to Health does not require permission to write active energy. Quiet Pace writes the estimate only with that permission and a known weight source. The update leaves earlier Health records unchanged.</li>
+        <li><b>Recording walks.</b> Walks recorded in Quiet Pace on iPhone or Apple Watch save only to Apple Health. Recording a walk requires permission to save workouts. Quiet Pace also asks to read and save distance to show your walking pace. A map is a reference for an outdoor walk. Quiet Pace does not record your walking path. During a save, the device can temporarily keep a fingerprint of a random code to prevent duplicate saves after an interruption. It contains no workout details.</li>
+        <li><b>Walking history.</b> If you include walks, Today, Trends and Activity read walking workouts and distance for the month shown. Quiet Pace does not save a copy of those walks. You can hide walks in Activity and manage read access in Apple Health.</li>
         <li><b>Motion &amp; fitness.</b> Used to measure your cadence during a run.</li>
       </ul>
 
       <h2>What we collect</h2>
       <p>We do not operate servers for Quiet Pace. The app does not send your runs, health data or location to the developer. If you choose to send us a file or a support message, we can see what you include.</p>
 
+      <h2>Today, Quiet Canvas and Milestones</h2>
+      <p>Your activity preference and optional first name stay on this device in the Milestones file. The Walk first setting stays on your Watch. To change your preference or remove your name, open Settings, choose Personalize Today, edit the fields and save.</p>
+      <p>When you plan a walk, Quiet Pace stores the goal and a reference to the selected saved route in the same protected file. The reference contains no coordinates. This plan stays on this device. In Plan, choose Open for the goal and Remove from walk to clear the plan. The saved route remains in your library. Choosing Use once on a new Quiet Canvas route opens walk setup without saving that route or replacing your plan.</p>
+      <p>Quiet Canvas keeps favorite starting places, sketches and workout links on this device. To find a route, it asks Apple Maps for walking directions between points based on your starting place and drawing. If you turn on route plan sync, the verified route and its name can sync to iCloud. The original sketch stays on this device.</p>
+      <p>Quiet Pace calculates running levels from your saved runs. On this device, it saves your monthly goals, earlier targets and edit times, challenge history, medal drawings and dedications, including drafts, names, inscriptions and notes. If walks are hidden when you change a goal, Quiet Pace can check earlier targets when you include walks again. Only workouts completed before the change can earn the earlier goal. Quiet Pace marks the Milestones file for exclusion from device backups and leaves it out of route plan sync and training file exports.</p>
+      <p>For Your Journey, your paired Apple Watch receives and keeps your latest running-day count, level and a landscape style based on the surface of your last run. The Watch draws its own medal. It does not receive your medal drawings or dedication text.</p>
+
+      <h2>Inner Circle and Quiet Light</h2>
+      <p>Inner Circle is free and requires no account. It keeps one active outing and any saved mosaics in a protected file on this device, excluded from backups and route sync. The file includes your plan, nicknames, companion choice, manual roll call and mosaic choices. Inner Circle does not track anyone’s live location or monitor safety.</p>
+      <p>A meeting pin is optional. If you add one, the invitation includes an Apple Maps link with the exact coordinates. Anyone with a copy can open it. Apple Maps may receive search terms, the displayed map area and the selected destination when you use these features. The meeting picker does not request your current location or use your saved favorites. Apple Maps handles your starting point and travel choices when you ask for directions.</p>
+      <p>Anyone with a copy of your invitation can see the outing name, time, meeting point, pace plan, any distance, pace, surface or hill details you add, any regroup stop, finish and public Quiet Light number. Your roll call and companion choice stay on your device. Choose a public meeting place and check the invitation before sharing. New invitations include a random outing reference and edition number so you can check for older copies. They do not identify the sender. Editing the same outing keeps your roll call and mosaic. To tell others about changes, share the updated invitation yourself.</p>
+      <p>Quiet Light shows a curve and four digits anyone nearby can see. It leaves out names and meeting details. The sign turns off after 60 seconds or when you switch apps. A cover hides the sign until you tap Return. Turn the screen back toward you first. On Apple Watch, enter the number yourself or tap Use iPhone sign. A reachable paired iPhone can send the current outing’s four digits. Check them before showing the sign.</p>
+      <p>For check-ins, you choose a message and a recipient. Quiet Pace opens a Messages draft with just the selected text. You can also copy the text to this device’s clipboard. If Messages reports a failure, you can retry. Quiet Pace cannot confirm delivery. Sharing a Quiet Mosaic sends artwork without names, routes or workout details.</p>
+      <p>Group photo is optional. You choose one picture in the system photo picker. Quiet Pace holds the draft in memory while you edit. Closing the editor clears it. When you choose Save or share, the system receives a new image with the frame and any caption or date you added. Quiet Pace leaves out the original file’s location tags, your guest list and your workout details. Faces, landmarks and anything you type can still identify people or places. Ask everyone in the photo before sharing. Copies you save or send stay with the destination you choose.</p>
+      <p>To remove an outing, open Plan → Explore → Inner Circle, choose Remove outing from this device and confirm. Removing or replacing an outing clears its plan, roll call, companion choice and draft mosaic. It cannot recall messages or copies already shared.</p>
+      <p>Mosaics you saved in Memories stay on this device. After you remove or replace the outing, Quiet Pace keeps only the outing identifier, the date and time you saved the mosaic and the number of curves. To delete a saved mosaic, open Inner Circle → Memories, choose Forget mosaic and confirm.</p>
+      <p>If the file is locked, unlock the device and try again. If the file appears damaged or comes from a newer version, choosing Start over and confirming permanently deletes the outing, roll call and all saved mosaics on this device.</p>
+
       <h2>Optional iCloud sync for route plans</h2>
-      <p>In build 22, route plan sync is off by default. To use it, enable it in Settings and approve the current Apple Account. A change of account pauses transfers until you approve the new account. Approving it can upload eligible plans already on this device, including plans synced from a previous account. Your private iCloud database can then store route names, paths, start points, distances, identifiers and save dates for routes you build and verify with Apple Maps. Route names and paths may reveal personal information, including places you visit.</p>
-      <p>Quiet Pace does not sync recorded workouts, health readings, routes from runs, imported files, notes or estimates learned from your training. Turning sync off stops transfers and leaves existing copies in iCloud. If you still use TestFlight build 21, sync was on by default and could include recorded runs, routes and notes. Turn it off on those devices before switching Apple Accounts. Build 22 does not read or remove those earlier synced records. Manage or delete those copies in Apple&#x27;s iCloud settings.</p>
+      <p>Starting with build 22, route plan sync is off by default. To use it, enable it in Settings and approve the current Apple Account. A change of account pauses transfers until you approve the new account. Approving it can upload eligible plans already on this device, including plans synced from a previous account. Your private iCloud database can then store route names, paths, start points, distances, identifiers and save dates for routes you build and verify with Apple Maps. Route names and paths may reveal personal information, including places you visit.</p>
+      <p>Route plan sync excludes recorded workouts, health readings, routes from runs, imported files, notes and estimates learned from your training. Turning sync off stops transfers and leaves existing copies in iCloud. If you still use TestFlight build 21, sync was on by default and could include recorded runs, routes and notes. Turn it off on those devices before switching Apple Accounts. Build 22 does not read or remove those earlier synced records. Manage or delete those copies in Apple&#x27;s iCloud settings.</p>
 
       <h2>Sharing with a coach</h2>
       <p>You can export a program review as a PDF and choose a destination yourself. A review can contain training history and performance estimates. Check what you send. A recipient can keep a copy. Earlier beta invitations use Apple CloudKit. You can inspect an existing invitation or stop sharing it. The app no longer uploads new reviews or feedback to CloudKit.</p>
 
       <h2>Data exports and diagnostics</h2>
-      <p>In Settings, Export all my data creates a ZIP file with your runs in GPX format, saved routes and notes. These files may include places you visit. Check the contents before you choose where to save or send them.</p>
+      <p>A route card shows the route name and shape. It leaves out your note unless you turn on Include note on card. Choosing Street map requests map imagery from Apple. A route shape or name can identify a location even without map labels.</p>
+      <p>In Settings, Export training files creates a ZIP containing GPX tracks, saved routes and their notes, journal entries and coach notes. When a matching run is available, the coach note includes its GPX filename. The ZIP omits “How it felt” text, heart rate and time-only durations. It can reveal where and when you ran. Review the files before choosing where to save or send them.</p>
       <p>Quiet Pace keeps up to 25 recent crash, hang and performance reports on your device. It does not send them automatically. When reports are available, use App health in Settings to share them with a recipient you choose or to clear them.</p>
 
       <h2>How your data is used</h2>
       <p>Quiet Pace calculates readiness, training load, records and other insights on your device. The developer receives none of these calculations.</p>
+
+      <h2>Spotlight, Siri and Shortcuts</h2>
+      <p>Quiet Pace makes run details such as dates, distance, duration, pace, elevation and surface available to Spotlight, Siri and Shortcuts on your device. These run entries leave out your “How it felt” notes. After an update from an earlier version, Quiet Pace asks Spotlight to remove older run entries and rebuilds them without notes. If removal fails, it tries again on a later launch. Your notes remain in the app.</p>
 
       <h2>Third parties</h2>
       <p>Quiet Pace does not include any third-party analytics or advertising SDKs, and does not embed
@@ -133,6 +156,7 @@
 
       <h2>Keeping and deleting your data</h2>
       <p>You can change app permissions in your device settings and manage Health access in Apple Health. Removing access stops future reads. Copies already imported into Quiet Pace remain on the device until deleted.</p>
+      <p>Deleting a dedication removes its name, inscription, notes and any draft linked to it. Your runs and Canvas medals remain. Deleting a run removes its dedication note and Canvas medal. If it was the last run in a dedication, Quiet Pace removes that dedication too. Deleting a run does not erase the dates you joined or left challenges, or the starting distance for The long way.</p>
       <p>You can delete a run in Quiet Pace or delete the app to remove its local data. Manage Health data in Apple Health and iCloud copies in your iCloud settings. Device backups are separate from route sync. Deleting the app does not remove exported files or copies you sent to someone else.</p>
 
       <h2>Children</h2>
@@ -146,7 +170,7 @@
 
       <footer>
         <p>Questions about privacy? Email <a href="mailto:cloud@clumsycloud.com">cloud@clumsycloud.com</a>.</p>
-        <p>Quiet Pace &mdash; running intelligence, kept private.</p>
+        <p><a href="support.html">Quiet Pace Support</a></p>
       </footer>
     </div>
   </main>

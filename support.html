@@ -3,42 +3,103 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Quiet Pace support — get help with the private running intelligence app.">
-  <title>Quiet Pace — Support</title>
+  <meta name="description" content="Get help with Quiet Pace on iPhone, iPad and Apple Watch. Find walks, check readiness, meet your group and manage your membership.">
+  <title>Quiet Pace · Support</title>
   <style>
     :root {
-      --ink: #090B10; --text: #ECEEF1; --muted: #949CAA;
-      --mint: #5AE0AE; --line: rgba(255,255,255,.09);
+      color-scheme: dark;
+      --ink: #090B10;
+      --text: #ECEEF1;
+      --muted: #949CAA;
+      --mint: #5AE0AE;
+      --line: rgba(255,255,255,.12);
       --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
     }
-    @media (prefers-color-scheme: light) {
-      :root { --ink: #FAFAF8; --text: #14171C; --muted: #5A6472; --mint: #0E8C63; --line: rgba(0,0,0,.10); }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--ink); color: var(--text);
+      font-family: var(--sans); line-height: 1.6; overflow-wrap: anywhere;
+      -webkit-font-smoothing: antialiased;
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { background: var(--ink); color: var(--text); font: 17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
-           max-width: 640px; margin: 0 auto; padding: 48px 22px 80px; }
-    h1 { font-family: var(--serif); font-size: 2rem; font-weight: 600; margin-bottom: .4em; }
-    h2 { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; margin: 1.8em 0 .5em; }
-    p { color: var(--muted); margin-bottom: 1em; }
-    a { color: var(--mint); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+    .wrap { width: min(720px, 100% - 44px); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .top-in { display: flex; align-items: center; gap: 10px; min-height: 60px; }
+    .mark { flex-shrink: 0; }
+    .brand { font-weight: 600; letter-spacing: -.01em; }
+    .brand span { color: var(--muted); font-weight: 400; }
+    main { padding: clamp(36px, 6vw, 60px) 0 40px; }
+    h1, h2 { font-family: var(--serif); font-weight: 500; line-height: 1.15; }
+    h1 { font-size: clamp(2rem, 5vw, 2.9rem); letter-spacing: -.02em; margin: 0 0 14px; }
+    h2 { font-size: 1.55rem; letter-spacing: -.01em; margin: 0 0 18px; }
+    p, dl, dd { margin: 0; }
+    p, dd { color: #D3D7DF; }
+    section, footer { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 28px; }
+    dt { font-weight: 600; margin: 20px 0 4px; line-height: 1.4; }
+    a {
+      display: inline-flex; align-items: center; max-width: 100%; min-height: 44px;
+      color: var(--mint); text-underline-offset: .2em;
+    }
+    a:hover { color: var(--text); }
+    :focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+    footer { padding: 14px 0 42px; margin-top: 0; }
   </style>
 </head>
 <body>
-  <h1>Quiet Pace — Support</h1>
-  <p>Quiet Pace is a private running app: your runs, your data, on your device and in Apple Health. No accounts, no servers, no tracking.</p>
+  <header>
+    <div class="wrap top-in">
+      <svg xmlns="http://www.w3.org/2000/svg" class="mark" width="30" height="21" aria-hidden="true" viewBox="0 0 800 560">
+      <g transform="translate(0 0) scale(1)">
+      <path fill="#63d8b4" d="M40 223C216 222 322 -1 572 18Q535 65 536 119C338 121 233 352 41 309C-11 297 -15 223 40 223Z M120 346C272 342 371 169 546 156Q568 218 629 243C444 231 309 463 118 436C61 428 61 349 120 346Z M223 465C340 445 399 330 535 293C582 278 608 345 570 371C480 432 420 558 236 555C179 554 169 475 223 465Z"/>
+      <circle cx="683" cy="103" r="103" fill="#ffffff"/>
+      </g>
+      </svg>
+      <span class="brand">Quiet Pace <span>· Support</span></span>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>How can we help?</h1>
+    <p>For help with Quiet Pace, email the developer. Tell us which device you use and what happened. Please leave out health data, meeting pins and guest names.</p>
+    <a href="mailto:cloud@clumsycloud.com?subject=Quiet%20Pace%20support">cloud@clumsycloud.com</a>
 
-  <h2>Get help</h2>
-  <p>Email <a href="mailto:cloud@clumsycloud.com?subject=Quiet%20Pace%20support">cloud@clumsycloud.com</a> and you'll hear back from the developer directly — usually within a day or two.</p>
+    <section>
+      <h2>Walks and runs</h2>
+      <dl>
+        <dt>Where are my walks?</dt>
+        <dd>With your permission, Quiet Pace saves walks only to Apple Health. Open Activity and turn on Walks from Apple Health to see them. Quiet Pace doesn’t record your walking route.</dd>
+        <dt>Why is readiness missing?</dt>
+        <dd>Readiness needs a recent heart rate variability or resting heart rate reading and at least seven earlier days of measurements from the same Apple Health source. Sleep data is optional.</dd>
+        <dt>What happens if I delete the app?</dt>
+        <dd>Deleting Quiet Pace removes its local data. Workouts in Apple Health, route plans you synced to iCloud and copies you shared stay where you saved or sent them. You can manage Health records in Apple Health and synced plans in iCloud settings.</dd>
+      </dl>
+    </section>
 
-  <h2>Common questions</h2>
-  <p><strong>Where is my data?</strong> On your iPhone, and — if you allow it — in Apple Health. Deleting the app deletes the app's own data; runs saved to Apple Health stay in Health until you remove them there.</p>
-  <p><strong>Restore a purchase:</strong> open the membership screen and tap <em>Restore Purchases</em>, signed in with the same Apple&nbsp;Account.</p>
-  <p><strong>Manage or cancel a subscription:</strong> iPhone Settings → your name → Subscriptions → Quiet Pace. Cancelling keeps membership until the end of the paid period.</p>
-  <p><strong>Readiness shows "getting to know you":</strong> readiness needs a few nights of sleep and heart data from Apple Health (an Apple Watch or any device that writes to Health). It fills in on its own.</p>
+    <section>
+      <h2>Inner Circle</h2>
+      <dl>
+        <dt>Do guests need an account?</dt>
+        <dd>No. Guests can read the invitation in their usual chat. Anyone with a copy can see the details, including the exact meeting pin if you added one. Inner Circle doesn’t track anyone’s live location.</dd>
+        <dt>Where is Quiet Light?</dt>
+        <dd>After you plan or join an outing, open Today and tap Quiet Light. On Apple Watch, open Quiet Light and tap Use iPhone sign when your paired phone is reachable, or enter the four digits. Confirm the number with the host in person.</dd>
+        <dt>What leaves the app with a group photo?</dt>
+        <dd>Choose one photo, a frame and an optional caption or date. Review the new image before sharing. Quiet Pace leaves out the original location tags, roll call and workout details. Faces and landmarks may still be visible. Ask everyone pictured first.</dd>
+        <dt>How do I delete an outing or a saved mosaic?</dt>
+        <dd>In Inner Circle, choose Remove outing from this device and confirm. This clears the plan, roll call, companion choice and draft mosaic. Saved mosaics stay in Memories. To delete one, open Memories, choose Forget mosaic and confirm. Shared copies remain with their recipients.</dd>
+      </dl>
+    </section>
 
-  <hr>
-  <p><a href="privacy.html">Privacy Policy</a></p>
+    <section>
+      <h2>Membership</h2>
+      <dl>
+        <dt>How do I restore a purchase?</dt>
+        <dd>Use the Apple Account you used to subscribe. In Quiet Pace, open Settings and tap Restore under Membership.</dd>
+        <dt>How do I manage or cancel my subscription?</dt>
+        <dd>In Quiet Pace, open Settings and tap Manage subscription under Membership. You can also open Settings on your iPhone, tap your name and choose Subscriptions → Quiet Pace.</dd>
+      </dl>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
 </body>
 </html>
