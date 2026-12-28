@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Get help with Quiet Pace on iPhone, iPad and Apple Watch. Find walks, check readiness, meet your group and manage your membership.">
+  <meta name="description" content="Get help with Quiet Pace on iPhone, iPad and Apple Watch. Find a walk, recover a Quiet Passport collection, check shift steps or manage a membership.">
   <title>Quiet Pace · Support</title>
   <style>
     :root {
@@ -32,17 +32,25 @@
     h1, h2 { font-family: var(--serif); font-weight: 500; line-height: 1.15; }
     h1 { font-size: clamp(2rem, 5vw, 2.9rem); letter-spacing: -.02em; margin: 0 0 14px; }
     h2 { font-size: 1.55rem; letter-spacing: -.01em; margin: 0 0 18px; }
-    p, dl, dd { margin: 0; }
-    p, dd { color: #D3D7DF; }
+    p { margin: 0; color: #D3D7DF; }
     section, footer { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 28px; }
-    dt { font-weight: 600; margin: 20px 0 4px; line-height: 1.4; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1.25rem; margin-top: 20px; }
+    nav a { font-size: .95rem; }
+    section { scroll-margin-top: 12px; }
+    details + details { border-top: 1px solid var(--line); }
+    summary { font-weight: 600; line-height: 1.45; padding: 14px 0; min-height: 48px; cursor: pointer; }
+    summary::marker { color: var(--mint); }
+    summary::-webkit-details-marker { color: var(--mint); }
+    details[open] summary { color: var(--mint); }
+    details p { padding-bottom: 14px; }
+    strong { color: var(--text); }
     a {
       display: inline-flex; align-items: center; max-width: 100%; min-height: 44px;
       color: var(--mint); text-underline-offset: .2em;
     }
     a:hover { color: var(--text); }
     :focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
-    footer { padding: 14px 0 42px; margin-top: 0; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; padding: 14px 0 42px; margin-top: 0; }
   </style>
 </head>
 <body>
@@ -59,47 +67,246 @@
   </header>
   <main class="wrap">
     <h1>How can we help?</h1>
-    <p>For help with Quiet Pace, email the developer. Tell us which device you use and what happened. Please leave out health data, meeting pins and guest names.</p>
+    <p>Tell us which device you use and what happened. Leave out health details, meeting pins, guest names and private inscriptions. Never send us a recovery file or code.</p>
     <a href="mailto:hello@clumsy.cc?subject=Quiet%20Pace%20support">hello@clumsy.cc</a>
 
-    <section>
-      <h2>Walks and runs</h2>
-      <dl>
-        <dt>Where are my walks?</dt>
-        <dd>With your permission, Quiet Pace saves walks only to Apple Health. Open Activity and turn on Walks from Apple Health to see them. Quiet Pace doesn’t record your walking route.</dd>
-        <dt>Why is readiness missing?</dt>
-        <dd>Readiness needs a recent heart rate variability or resting heart rate reading and at least seven earlier days of measurements from the same Apple Health source. Sleep data is optional.</dd>
-        <dt>What happens if I delete the app?</dt>
-        <dd>Deleting Quiet Pace removes its local data. Workouts in Apple Health, route plans you synced to iCloud and copies you shared stay where you saved or sent them. You can manage Health records in Apple Health and synced plans in iCloud settings.</dd>
-      </dl>
+    <nav aria-label="Help topics" id="topics">
+      <a href="#passport">Quiet Passport</a>
+      <a href="#recovery">Passport recovery</a>
+      <a href="#workouts">Walks and runs</a>
+      <a href="#shift">Quiet Shift</a>
+      <a href="#routes">Routes</a>
+      <a href="#circle">Inner Circle</a>
+      <a href="#membership">Membership</a>
+    </nav>
+
+    <section id="passport" aria-labelledby="passport-heading">
+      <h2 id="passport-heading">Quiet Passport</h2>
+      <details>
+        <summary>How do I start a city in Quiet Passport?</summary>
+        <p>On Today, tap Choose your first city before starting a workout. Pick one of 12 cities, tap Choose this city and close the picker. You can build Kyoto from home without location access. You can also skip Quiet Passport and start your workout. Choosing a city later won’t count an earlier outing.</p>
+        <p>Tap Add your hometown to put a name on your Passport. This optional label stays on this device. You can change or remove it at any time. It never changes which city earns the day.</p>
+        <p>A piece takes 30 active minutes in a day, at any pace. Walks and runs add up, so three 10-minute walks count. Find it on Today or open your city in Quiet Passport. With your eighth piece, tap View medal on Today or open the stamp in Quiet Passport. There’s no deadline.</p>
+      </details>
+      <details>
+        <summary>How do I pause or change my city?</summary>
+        <p>On Today, open City options beside your city. Choose Pause collecting to take a break. Tap Resume collecting when you’re ready. You keep the days you’ve earned.</p>
+        <p>Choose Change city to browse. Closing the picker keeps your current city. To switch, choose a city and confirm. Use Continue here to return to an unfinished city.</p>
+        <p>After day eight, City options offers Hide from Today. You keep every medal. After you complete Kyoto, Lisbon, Mexico City, Cape Town, Tokyo and Sydney, you can tap Show on Today on the front of a medal when no unfinished city is active. Your collection is separate from the monthly landscape.</p>
+      </details>
+      <details>
+        <summary>How do I count my first walk?</summary>
+        <p>Choose a city before the walk. On iPhone, tap Start Quiet Pace. Walk indoors or out, then tap Finish → Finish and review → Walk → Save workout. Walk saved means the workout is in Apple Health.</p>
+        <p>The finish screen shows your active minutes and your miles. At 30 minutes in a day, you find a piece. Walks you record in Quiet Pace count toward your city right away. Tap Done to see your progress on Today.</p>
+        <p>After your first walk, Quiet Pace offers once to include walks from Apple Health. This counts them toward your monthly goal and shows them in Today, Trends and Activity. It also lets walks from other apps count toward your city. Tap Include walks from Apple Health, then Continue, and allow workout read access. Choose Not now to skip it. You can turn it on later from your city or in Activity.</p>
+      </details>
+      <details>
+        <summary>Why didn’t my outing add a piece?</summary>
+        <p>Only workouts started while a city was selected can count. A piece takes 30 active minutes in a day. Paused time doesn’t count. Until then, Today shows your minutes so far. A Quiet Shift with at least 7,000 steps earns a piece on its own. Choose a city before it starts, tap Show on Today before it ends, and open Quiet Pace within three days. Typed-in workouts and steps outside a shift don’t count.</p>
+        <p>To count walks from other apps, include walks from Apple Health and allow workout read access. For a missing walk, check the workout and read access in Apple Health. Pull down on Today to refresh. Once a day has its piece, another outing that day doesn’t add a second one, even if you switch cities.</p>
+        <p>Quiet Passport uses the time zone where you first chose a city. Look under Collection time zone in Quiet Passport settings if you travel. After a day counts, if you change cities or time zones, the active city shows when the next day starts in local time. If a workout appears late, it counts toward the city selected when it started, unless another outing already counted for that day. If you include walks, Quiet Passport can check earlier months for walks that started while you had an unfinished city selected. Days you’ve earned stay with their city.</p>
+        <p>After a restore, only outings started after you restored the file can add days. Quiet Passport won’t fill gaps in a saved copy from earlier workouts.</p>
+      </details>
+      <details>
+        <summary>What if I changed my clock?</summary>
+        <p>If your clock moved back past your latest city selection or pause, check the date and time before switching again. Quiet Passport skips new credit from the start of the calendar day before it detects the change, in your collection’s original time zone. If Quiet Pace notices the change on Tuesday, that means midnight at the start of Monday. Detection may happen later if the app was closed. The usual rules apply to outings starting at or after the recorded time of the selection or pause. Some late workouts may miss credit. You keep your workouts and the days you’ve earned.</p>
+      </details>
+      <details>
+        <summary>What can others see on my medal?</summary>
+        <p>Tap Set as favorite to pin one medal to your collection. Tap Turn it over to see the date of your eighth piece and add an inscription. Share front sends only the city artwork. Your note, date, favorite choice and route stay out of the image. Check screenshots before sharing them. They can show your private details.</p>
+      </details>
+      <details>
+        <summary>How do I show my city on Apple Watch?</summary>
+        <p>In Quiet Passport, tap the settings button and turn on Show on Apple Watch. The Watch follows the city on Today. Your paired Watch receives only its city code and stage for Quiet Passport. Hiding the city clears it from your Watch at the next successful sync. With the setting still on, showing a city again brings it back to your Watch at the next sync. To stop showing cities on your Watch, turn off Show on Apple Watch and let it sync. If saving fails, retry before closing the app. Check that the switch stays off after reopening Quiet Pace.</p>
+      </details>
     </section>
 
-    <section>
-      <h2>Inner Circle</h2>
-      <dl>
-        <dt>Do guests need an account?</dt>
-        <dd>No. Guests can read the invitation in their usual chat. Anyone with a copy can see the details, including the exact meeting pin if you added one. Inner Circle doesn’t track anyone’s live location.</dd>
-        <dt>Where is Quiet Light?</dt>
-        <dd>After you plan or join an outing, open Today and tap Quiet Light. On Apple Watch, open Quiet Light and tap Use iPhone sign when your paired phone is reachable, or enter the four digits. Confirm the number with the host in person.</dd>
-        <dt>What leaves the app with a group photo?</dt>
-        <dd>Choose one photo, a frame and an optional caption or date. Review the new image before sharing. Quiet Pace leaves out the original location tags, roll call and workout details. Faces and landmarks may still be visible. Ask everyone pictured first.</dd>
-        <dt>How do I delete an outing or a saved mosaic?</dt>
-        <dd>In Inner Circle, choose Remove outing from this device and confirm. This clears the plan, roll call, companion choice and draft mosaic. Saved mosaics stay in Memories. To delete one, open Memories, choose Forget mosaic and confirm. Shared copies remain with their recipients.</dd>
-      </dl>
+    <section id="recovery" aria-labelledby="recovery-heading">
+      <h2 id="recovery-heading">Passport recovery</h2>
+      <details>
+        <summary>How do I keep my collection if I lose my phone?</summary>
+        <p>After your first piece in Quiet Passport, open Today → Quiet Passport → Passport recovery. Tap Create recovery file. Keep the code somewhere separate that you can reach without your phone. Anyone with the file and code can read your private inscriptions. Don’t send either to support. We can’t replace a lost code. Apple Health history and synced route plans can’t rebuild a lost collection.</p>
+        <p>Turn on I saved my code separately. Tap Save file and choose an external drive for the encrypted file. Avoid cloud storage. In Passport recovery, tap Check a saved file. Choose the file, enter its code and tap Review collection. Check the city details and tap Done. This opens a summary without changing your collection.</p>
+        <p>Each file has its own code. Save a new file and its new code after progress you want to keep. Files don’t update automatically. Quiet Passport stays out of route sync, and Quiet Pace asks the system to exclude the collection from device backups.</p>
+      </details>
+      <details>
+        <summary>How do I restore Quiet Passport?</summary>
+        <p>On the new device, open Today → Quiet Passport → Passport recovery <strong>before choosing a city</strong>. Quiet Passport must be empty. Tap Choose recovery file. Select your file, enter its code and tap Review collection. Check the details, then tap Restore Quiet Passport. You can’t merge two collections.</p>
+        <p>You get back your medals, earned dates, unfinished cities, favorite and inscriptions as they were when you saved the file. You keep the original collection time zone. Quiet Passport returns to your chosen city or stays paused if you’d paused collecting. The file can’t restore later progress. Choose a city if needed, then start a new outing to add a day. The file leaves out First Steps progress, other awards, workouts, routes, steps, Health permissions, your hometown and the View medal prompt. If this device already has a hometown label, it stays in place. Show on Apple Watch stays off until you turn it on.</p>
+      </details>
+      <details>
+        <summary>How do I erase my collection?</summary>
+        <p>Hiding walks or deleting a workout leaves your city artwork in place. To remove it, open Today → Quiet Passport, then tap the settings button. Choose Erase Quiet Passport and confirm. This clears your city collection, hometown, medal prompt, favorite and inscriptions on this device. Your workouts and monthly landscape stay intact. The paired Watch clears its display at the next successful sync. To remove recovery files, delete them separately wherever you saved them.</p>
+      </details>
+      <details>
+        <summary>What happens if I delete the app?</summary>
+        <p>To keep your city collection, save and check a recovery file before deleting the app. Keep its code separately. You’ll need both to restore your city progress.</p>
+        <p>Deleting Quiet Pace removes its local data. Workouts in Apple Health, route plans you synced to iCloud and copies you shared stay where you saved or sent them. You can manage Health records in Apple Health and synced plans in iCloud settings.</p>
+      </details>
     </section>
 
-    <section>
-      <h2>Membership</h2>
-      <dl>
-        <dt>How do I restore a purchase?</dt>
-        <dd>Use the Apple Account you used to subscribe. In Quiet Pace, open Settings and tap Restore under Membership.</dd>
-        <dt>How do I manage or cancel my subscription?</dt>
-        <dd>In Quiet Pace, open Settings and tap Manage subscription under Membership. You can also open Settings on your iPhone, tap your name and choose Subscriptions → Quiet Pace.</dd>
-      </dl>
+    <section id="workouts" aria-labelledby="workouts-heading">
+      <h2 id="workouts-heading">Walks and runs</h2>
+      <details>
+        <summary>What does Start Quiet Pace do?</summary>
+        <p>Start on iPhone or Apple Watch. You can walk, run or switch between the two. This free mode requires Motion &amp; Fitness. It estimates distance when available. It records no route. You need permission to save workouts in Apple Health.</p>
+        <p>Tap Finish → Finish and review. Choose Walk or Run for the whole outing, then tap Save workout. Walks save to Apple Health. On iPhone, switch to Run on Today. Tap Run with GPS or Free run, then Start Free Run. With location off you can record time alone on iPhone. On Watch, use Start Free Run.</p>
+      </details>
+      <details>
+        <summary>How do I hear First Steps?</summary>
+        <p>On iPhone, open Today → First Steps. Before your first walk, tap Play introduction to listen without starting a workout. The introduction and six English cues use an AI-generated voice and play offline. Turn on Voice coaching to hear the cues. You can keep following the written cues instead.</p>
+        <p>Coaching starts off on each device. If the switch is missing on iPhone, choose Spoken in Cues and turn on Voice announcements. Set coaching separately on Apple Watch. The introduction plays on iPhone and iPad only.</p>
+        <p>Pausing stops a cue. It won’t replay when you resume. After a call or a headphone disconnect, turn coaching back on if you want more cues.</p>
+      </details>
+      <details>
+        <summary>Can I finish First Steps by walking?</summary>
+        <p>Yes. On Today, open First Steps and tap Start a walk. Give Apple Health permission to save workouts. All four stages are free. You can walk every one, even at home with time alone.</p>
+        <p>After each guided save, choose Repeat next time or Move on. At the end of the steady outing, choose Finish First Steps. The separate First 5K medal requires one measured run of at least 5 km.</p>
+        <p>To start the guide on Watch, install Quiet Pace on your paired Apple Watch. Before joining the guide, open First Steps on iPhone and tap Set up on Apple Watch. Once it syncs, tap Start First Steps on Watch. Record on one device at a time. Leaving the guide clears its progress and keeps your workouts and medals.</p>
+      </details>
+      <details>
+        <summary>Why can’t I see a distance?</summary>
+        <p>Start Quiet Pace estimates distance from motion when available. Sometimes only time is available. If the receipt says only time was saved to Apple Health, check distance write access there. The phone can keep a run estimate in Quiet Pace even when it couldn’t save that distance to Health. For walks, Quiet Pace keeps only the start, end, active time, distance and a workout code, so they count toward your city and miles.</p>
+        <p>First Steps can use time alone. When motion is unavailable, pause and resume by hand. Choose Walk or Run at the finish.</p>
+      </details>
+      <details>
+        <summary>What if a workout was interrupted?</summary>
+        <p>Open Today and let Quiet Pace check for the workout. If the check fails, tap Try again. Review a recovered workout before you start another. If the save was unconfirmed, check Apple Health before recording again.</p>
+      </details>
+      <details>
+        <summary>Where is my walk?</summary>
+        <p>Quiet Pace saves walks to Apple Health. Check the workout in Health first. Your city and miles count walks you record without any setting. To see them in Activity and count them toward your goal, choose Include walks from Apple Health in Activity. Check workout read access in Health if the walk is still missing. If a save was unconfirmed, check Health before recording another walk.</p>
+        <p>Quiet Pace doesn’t record your walking route.</p>
+      </details>
+      <details>
+        <summary>Why is the clock paused?</summary>
+        <p>After an automatic stop, keep walking or running. Motion access helps Quiet Pace recognize a slow restart. If the clock stays paused, tap Resume. If you paused by hand, only Resume starts it again. To keep the clock running through stops, turn off Auto-pause before starting. Set this on each device separately.</p>
+      </details>
+      <details>
+        <summary>How do goals work?</summary>
+        <p>Choose Set goal in Activity. A shared goal counts each day once, even when you both walk and run that day. Both workouts remain visible when walks are included. To change your next walk, open Plan. Choose Open to clear a time or distance target. Removing the route from the walk keeps it in your library.</p>
+      </details>
+      <details>
+        <summary>Why are calories missing?</summary>
+        <p>Start Quiet Pace does not estimate calories. A run from Run with GPS on iPhone needs a readable weight in Apple Health to estimate energy. Without a weight, you can still record a run. To save a measured run in Health, allow workouts and walking or running distance. Sharing estimated energy and the route is optional.</p>
+      </details>
+      <details>
+        <summary>Why is readiness missing?</summary>
+        <p>Readiness needs a recent heart rate variability or resting heart rate reading and at least seven earlier days of measurements from the same Apple Health source. Sleep data is optional.</p>
+      </details>
+      <details>
+        <summary>How do I play my playlist?</summary>
+        <p>On iPhone, open Today → Settings → Soundtrack. Tap Connect Apple Music, allow access and choose a playlist. On Today, choose Run, then Run with GPS or Free run. Tap Start Free Run. Tap Play playlist when you’re ready. Once your playlist loads, Quiet Pace replaces the queue in Music and turns off shuffle. Playback can still fail. Spoken cues can briefly lower music or interrupt spoken audio. You can pause, resume or skip tracks during the run. Music can keep playing after you finish. Use the Music app to control it afterward. Under Soundtrack, tap Forget playlist to clear your choice without deleting the playlist from Apple Music.</p>
+        <p>You need an Apple Music subscription and a playlist in your library for playback. The controls are free in Quiet Pace. They’re unavailable in Start Quiet Pace and on Apple Watch. You can record without connecting Apple Music.</p>
+      </details>
+      <details>
+        <summary>Where is my landscape?</summary>
+        <p>On Today, open Settings → Personalize Today → Landscape. Choose a US city or The Coast. You can also enter your own place name and pick one of nine scenery styles. Preview the scene, then tap Save. This free feature needs no location access. Turn your phone upright to see it. To return to the original illustration, choose Jade and tap Save.</p>
+        <p>Each active day adds a light, even if you walk and run on the same day. To count walks, choose Include walks from Apple Health in Activity and allow read access. The pattern depends on which days you go. It changes each month and uses no route data. Tap the city on Today to preview a change. If a workout arrives late, pull down on Today to refresh. To return to the default, choose Jade and tap Save.</p>
+      </details>
+    </section>
+
+    <section id="shift" aria-labelledby="shift-heading">
+      <h2 id="shift-heading">Quiet Shift</h2>
+      <details>
+        <summary>How do I see my steps during a shift?</summary>
+        <p>On iPhone, open Today → Settings → Quiet Shift. Choose the start and end of a shift that’s in progress. Tap Show on Today. If asked, allow access to Steps in Apple Health.</p>
+        <p>Turn on Light Kyoto with steps to see the city take shape for this shift. This creates no workout and uses no location. A shift with at least 7,000 steps earns that day’s piece. Choose a city before it starts, tap Show on Today before it ends, and open Quiet Pace within three days. Your monthly landscape stays the same.</p>
+      </details>
+      <details>
+        <summary>Why does my step count look different?</summary>
+        <p>Quiet Shift counts readings from Apple Health that fit between the start of your shift and the latest check. A reading that overlaps either end won’t count. The total can change as your devices sync. If it’s empty, check Steps access in Apple Health and try again later.</p>
+      </details>
+      <details>
+        <summary>Can I use the same hours again?</summary>
+        <p>Turn on Remember these hours to save the start and end times on your iPhone. You still choose when to start each shift. Forget saved hours removes the two times after you confirm. Your current shift continues.</p>
+        <p>The active shift and its readings clear when the shift ends, when you turn off Quiet Shift or when the iPhone app quits. Your iPhone keeps the start and end times so the finished shift can still earn its piece. It also remembers whether the day counted and whether you’ve seen the finish screen.</p>
+      </details>
+      <details>
+        <summary>How do I see Quiet Shift on my Watch?</summary>
+        <p>With the Watch app installed, turn on Show on Apple Watch for this shift before you tap Show on Today on iPhone. Open Quiet Shift on your Watch with your paired iPhone nearby. You may need to unlock the phone. This choice applies to one shift.</p>
+        <p>The Watch asks your iPhone for the current total. It doesn’t save your readings or receive your schedule. After you turn off sharing, the last count may remain on screen for up to 30 seconds.</p>
+      </details>
+    </section>
+
+    <section id="routes" aria-labelledby="routes-heading">
+      <h2 id="routes-heading">Routes</h2>
+      <details>
+        <summary>Can I follow a shape?</summary>
+        <p>With membership, open Plan → Explore → Draw a route. Draw a line or choose a shape in Quiet Canvas. Search to center the map, then place your own starting pin. If an earlier favorite needs a new pin, tap the map to choose it. Review the walking paths from Apple Maps. On outdoor walks, use the map on iPhone for reference. Quiet Pace does not record your walking path.</p>
+        <p>For a single walk, choose Use once. Your existing plan stays in place. To use the route again, save it and choose Use for walk. Nearby suggestions marked Made for you are for one outing. To plan your own route, open Activity → Routes and tap Build your own or the pencil.</p>
+      </details>
+      <details>
+        <summary>Why does a saved plan need a connection?</summary>
+        <p>New plans keep your pins or points from your drawing, how you want to finish and whether you allowed a nearby start. Open the plan online to get fresh walking directions from Apple Maps. The path and distance may change. If the path won’t load, your pins stay saved. Check your connection and tap Try again. Quiet Pace doesn’t save these directions or offer them as a route card or GPX file.</p>
+        <p>Private iCloud sync is optional. After you confirm the Apple Account, only new verified plans can sync. This update leaves earlier saved routes and recorded runs alone. Copies already in iCloud can remain there.</p>
+      </details>
+    </section>
+
+    <section id="circle" aria-labelledby="circle-heading">
+      <h2 id="circle-heading">Inner Circle</h2>
+      <details>
+        <summary>Do guests need an account?</summary>
+        <p>No. Guests can read the invitation in their usual chat. Anyone with a copy can see the details, including the exact meeting pin if you added one. Inner Circle doesn’t track anyone’s live location.</p>
+      </details>
+      <details>
+        <summary>How do I find my group?</summary>
+        <p>Open Inner Circle from Plan → Explore, or from Today after your first saved outing. Create or join one outing at a time. Share the invitation only with people you trust. Anyone with a copy can see the meeting details and the exact pin if you add one. After editing, share the new invitation yourself. Previous copies don’t update. Your roll call and companion choices stay on your device. Agree on a regroup point in person. Check-ins are optional messages. Quiet Pace doesn’t monitor arrivals or track the group.</p>
+      </details>
+      <details>
+        <summary>Where is Quiet Light?</summary>
+        <p>Show Quiet Light before starting your workout. On iPhone, open it from Today at the meeting point. On Apple Watch, open Quiet Light and choose Use iPhone sign when the phone is reachable or enter the same four digits. Check the number against your invitation. Confirm the group in person. Anyone can see the sign. It turns off after a minute or when you leave the app. Tap Return to see your outing again.</p>
+      </details>
+      <details>
+        <summary>Do I need to wave or check in?</summary>
+        <p>No. The host can welcome you with a nod. If you want to let someone know you’ve arrived, open your outing in Inner Circle, then Companion and check-ins. Choose “I’m here” and tap Open Messages draft if available. You choose the recipient and whether to send it. You can also use Copy message. Quiet Pace doesn’t alert the group when you arrive.</p>
+      </details>
+      <details>
+        <summary>What does a group photo include?</summary>
+        <p>Choose Group photo in your outing. Pick a photo you have permission to use. Tap Review photo to check the frame and any caption or date. Save or share creates a copy without the original location tags, roll call or workout details. Faces and landmarks can still be visible. Ask everyone pictured before sharing.</p>
+      </details>
+      <details>
+        <summary>How do I delete an outing or a saved mosaic?</summary>
+        <p>In Inner Circle, choose Remove outing from this device and confirm. This clears the plan, roll call, companion choice and draft mosaic. Saved mosaics stay in Memories. To delete one, open Memories, choose Forget mosaic and confirm. Shared copies remain with their recipients.</p>
+      </details>
+    </section>
+
+    <section id="membership" aria-labelledby="membership-heading">
+      <h2 id="membership-heading">Membership</h2>
+      <details>
+        <summary>What’s included for free?</summary>
+        <p>Record walks and runs, complete First Steps, collect city medals in Quiet Passport and grow your miles medal for free. Your readiness score is free when Apple Health has enough data. Quiet Pace Intelligence adds adaptive plans, Route Studio and Quiet Canvas.</p>
+      </details>
+      <details>
+        <summary>Where can I see the price or continue for free?</summary>
+        <p>On Today, open Settings → Membership → See membership. Scroll to see your local prices and renewal terms. Tap All benefits for the details. Tap Continue free or close the screen to return without buying.</p>
+      </details>
+      <details>
+        <summary>Which plan has a trial?</summary>
+        <p>Only Annual offers a one-month free trial to eligible new subscribers. Monthly has no trial. Check the plan, price and first charge date on Apple’s payment sheet before you confirm. Both plans renew automatically until canceled. To avoid a charge after a free trial, cancel at least 24 hours before it ends.</p>
+      </details>
+      <details>
+        <summary>Why does it say Waiting for approval?</summary>
+        <p>Membership starts when Apple confirms the purchase. Tap Check status and view plans before trying again.</p>
+      </details>
+      <details>
+        <summary>What happens if I switch plans?</summary>
+        <p>Monthly and annual include the same features. Switching to annual starts the new plan immediately. Switching to monthly takes effect when your annual plan renews. Check the price and date Apple shows before you confirm.</p>
+      </details>
+      <details>
+        <summary>How do I restore a purchase?</summary>
+        <p>Use the Apple Account you used to subscribe. In Quiet Pace, open Settings and tap Restore under Membership. If you see Manage subscription, your membership is already active.</p>
+      </details>
+      <details>
+        <summary>How do I manage or cancel my subscription?</summary>
+        <p>If your membership is active, open Settings in Quiet Pace and tap Manage subscription under Membership. You can also open Settings on your iPhone, tap your name and choose Subscriptions → Quiet Pace.</p>
+      </details>
     </section>
   </main>
   <footer class="wrap">
     <a href="privacy.html">Privacy Policy</a>
+    <a href="#topics">Back to topics</a>
+    <p>Apple and Apple Music are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
   </footer>
 </body>
 </html>
